@@ -99,6 +99,10 @@ h2{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:clamp(2rem,4
 .exp .tag{display:inline-block;background:var(--chip);color:var(--accent);font-weight:500;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;padding:6px 14px;border-radius:999px;margin-bottom:16px}
 .exp h3{font-family:"Cormorant Garamond",serif;font-size:1.9rem;font-weight:600;margin:0 0 6px;line-height:1.2}
 .exp .where{color:var(--muted);margin:0 0 16px}
+.exp + .exp{margin-top:16px}
+.exp .meta{display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--muted);font-size:.95rem;margin:0 0 16px}
+.exp .meta span{display:inline-flex;align-items:center;gap:7px}
+.exp .meta span::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--gold);flex:none}
 .exp ul{margin:0;padding-left:20px}
 .exp li{margin-bottom:9px}
 .exp li::marker{color:var(--accent)}
@@ -214,14 +218,25 @@ footer .heart{color:var(--accent)}
     <div class="rule"></div>
     <article class="exp">
       <span class="tag">Tata Consultancy Services</span>
-      <h3>SQL / Oracle SPOC — Airbus C295</h3>
-      <p class="where">Database support for the Airbus C295 programme</p>
+      <h3>IT Consultant</h3>
+      <p class="meta"><span>Full-time</span><span>Mar 2019 – Sep 2026</span><span>Karnataka</span></p>
+      <p class="where">SQL / Oracle SPOC — database support for the Airbus C295 programme</p>
       <ul>
         <li>Single point of contact for SQL and Oracle database matters on the programme.</li>
         <li>Oracle DBA work: keeping data available, consistent, and query-ready for the team.</li>
         <li>Worked across enterprise tooling — ServiceNow, Zendesk, Jira — to track, resolve, and document issues.</li>
         <li>Turned data into insight with Power BI reporting for stakeholders.</li>
       </ul>
+    </article>
+    <article class="exp">
+      <span class="tag">Sitel India</span>
+      <h3>Software Analyst</h3>
+      <p class="meta" style="margin-bottom:0"><span>Feb 2018 – Mar 2019</span><span>Chennai</span></p>
+    </article>
+    <article class="exp">
+      <span class="tag">Allsec</span>
+      <h3>Quality Operations Manager</h3>
+      <p class="meta" style="margin-bottom:0"><span>Jan 2017 – Feb 2018</span><span>Chennai</span></p>
     </article>
   </section>
 
